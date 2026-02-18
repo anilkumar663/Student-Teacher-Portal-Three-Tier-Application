@@ -10,7 +10,7 @@ function Home() {
     <Box py={16} textAlign="center">
       <Helmet>
         <title>Home • Student–Teacher Portal</title>
-        <meta name="description" content="Welcome to the Student–Teacher Portal" />
+        <meta name="description" content="Welcome to the Database Portal" />
       </Helmet>
       <VStack spacing={6}>
         <Heading size="2xl">Welcome to Student–Teacher Portal</Heading>
