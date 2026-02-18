@@ -13,15 +13,15 @@ function Home() {
         <meta name="description" content="Welcome to the Database Portal" />
       </Helmet>
       <VStack spacing={6}>
-        <Heading size="2xl">Welcome to Student–Teacher Portal</Heading>
-        <Text color="gray.600" _dark={{ color: 'gray.300' }}>
+        <Heading size="2xl">Welcome to Database Portal</Heading>
+        <Text color="gray.600" _dark={{ color: 'red.300' }}>
           Choose your role to continue
         </Text>
         <HStack spacing={4}>
-          <Button as={RouterLink} to="/student" size="lg">
+          <Button as={RouterLink} to="/Anil" size="lg">
             Student
           </Button>
-          <Button as={RouterLink} to="/teacher" size="lg" variant="outline">
+          <Button as={RouterLink} to="/Vedansh" size="lg" variant="outline">
             Teacher
           </Button>
         </HStack>
