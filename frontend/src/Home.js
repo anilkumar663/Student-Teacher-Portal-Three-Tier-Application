@@ -10,18 +10,18 @@ function Home() {
     <Box py={16} textAlign="center">
       <Helmet>
         <title>Home • Student–Teacher Portal</title>
-        <meta name="description" content="Welcome to the Database Portal" />
+        <meta name="description" content="Welcome to the Student-Teacher Portal" />
       </Helmet>
       <VStack spacing={6}>
-        <Heading size="2xl">Welcome to Database Portal</Heading>
+        <Heading size="2xl">Welcome to Student-Teacher Portal</Heading>
         <Text color="gray.600" _dark={{ color: 'red.300' }}>
           Choose your role to continue
         </Text>
         <HStack spacing={4}>
-          <Button as={RouterLink} to="/Anil" size="lg">
+          <Button as={RouterLink} to="/Student" size="lg">
             Student
           </Button>
-          <Button as={RouterLink} to="/Vedansh" size="lg" variant="outline">
+          <Button as={RouterLink} to="/Teacher" size="lg" variant="outline">
             Teacher
           </Button>
         </HStack>
